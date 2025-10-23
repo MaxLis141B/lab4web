@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Author" content="Лісовий Максим">
+    <meta name="Description" content="Новини компанії з продажу косметики Еко-Б'юті">
+    <meta name="Keywords" content="новини, косметика, акції">
+    <title>Новини фірми "Еко-Бьюті"</title>
+    <style type="text/css" media="screen">
+        .news-article { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Новини "Еко-Бьюті"</h1>
+    </header>
+
+    <nav>
+        <p>Навігація по сайту:</p>
+        <ul>
+            <li><a href="index.html">Сторінка автора</a></li>
+            <li><a href="company.html">Інформація про фірму</a></li>
+            <li><a href="news.html">Новини фірми</a></li>
+            <li><a href="menu.html">Головне меню</a></li>
+        </ul>
+    </nav>
+    <hr>
+    
+    <section class="news-feed">
+
+        <div style="background-color: #f9f9f9;" id="news1" class="news-article">
+            <h2>Нова лінійка з вітаміном C<sup style="color: orange;" id="sup1">10</sup>!</h2>
+            <p><time datetime="2025-10-08" lang="uk" class="news-date">8 Жовтня, 2025</time></p>
+            <p>
+                <span style="font-weight: bold;">Ми раді представити</span> нашу нову сироватку! 
+                <mark datetime="2025-10-08">Вона містить у 10 разів більше вітаміну C</mark>, що допомагає боротися зі старінням шкіри.
+                Формула містить H<sub style="color: blue;" class="formula-sub" title="Вода">2</sub>O та інші компоненти.
+            </p>
+        </div>
+        
+        <aside class="promo" id="promo-banner">
+            <h3>Акція!</h3>
+            <p>
+                Замовляйте два товари та отримуйте третій у подарунок! Ця пропозиція читається як зліва направо, 
+                а ось приклад зворотнього тексту: <bdo lang="uk" dir="rtl">!окурнадоп у йітерт етйумирто</bdo>
+            </p>
+        </aside>
+
+        <div id="news2" class="news-article">
+            <h2>Інтерактивний каталог продукції</h2>
+            <img src="https://via.placeholder.com/300x100.png?text=Категорії+товарів" alt="Категорії" height="100" border="1" title="Натисніть на категорію" usemap="#products">
+            
+            <map name="products" id="productsMap" target="_blank" tabindex="1">
+                 <area shape="rect" coords="0,0,100,100" href="#" title="Догляд за обличчям" id="area1" class="map-link" onfocus="">
+                <area shape="rect" coords="101,0,200,100" href="#" title="Догляд за волоссям" id="area2" class="map-link" onfocus="">
+                <area shape="rect" coords="201,0,300,100" href="#" title="Догляд за тілом" id="area3" class="map-link" onfocus="">
+            </map>
+            <p>Спробуйте наш новий інтерактивний каталог. <wbr class="break-point">Це дозволить вам швидко знайти потрібний товар.</p>
+            <p>
+                Для детальної інформації відвідайте нашу сторінку у <a href="https://www.facebook.com/ecobeauty" target="_blank" rel="noopener noreferrer" class="social-link" lang="en">Facebook</a>.
+            </p>
+        </div>
+
+    </section>
+    
+    <hr>
+    <footer class="site-footer" title="Підвал сайту">
+        <p>&copy; 2025, Еко-Бьюті. Всі права захищено.</p>
+    </footer>
+
+</body>
+</html>

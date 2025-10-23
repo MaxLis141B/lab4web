@@ -1,0 +1,152 @@
+/* --- Загальні стилі для сторінки --- */
+body {
+    font-family: sans-serif;
+    color: #333;
+    background-color: #f4f4f9;
+    background-image: url('https://www.transparenttextures.com/patterns/subtle-zebra-3d.png');
+    background-attachment: scroll;
+    background-position: 50% 0;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+header, footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #e3f2fd;
+}
+
+/* --- Стилізація заголовків та абзаців --- */
+h1, h2, h5, h6 {
+    border-top-color: navy;
+}
+
+p::first-line {
+    font-weight: bold;
+}
+
+p.main-text {
+    line-height: 1.6;
+}
+
+/* --- Селектори за ID --- */
+#mainHeader {
+    border-bottom-style: dotted;
+    border-bottom-width: thin;
+}
+
+#footerInfo {
+    color: darkblue !important;
+}
+
+#contact-info {
+    position: relative;
+    left: 20px;
+    border: 2px groove #aabbcc;
+    padding-left: 10px;
+}
+
+#productsMap {
+    position: relative;
+    height: 100px;
+}
+
+/* --- Навігація та посилання --- */
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+nav ul li:last-child {
+    margin-right: 0;
+}
+
+a:active {
+    color: red;
+}
+
+/* --- Стилізація компонентів та класів --- */
+.news-feed {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px;
+}
+
+.news-article {
+    min-height: 100px;
+    overflow: auto;
+    outline: 1px solid #ddd;
+}
+
+.news-article > h2::before {
+    content: "Text"; /* Використано ваш текст "Text" */
+    color: green;
+}
+
+.formula-sub {
+    vertical-align: sub;
+}
+
+.hobbies-list {
+    display: block;
+}
+
+/* --- Селектори атрибутів та псевдокласи --- */
+[title] {
+    text-decoration: underline dotted;
+}
+
+[class^="header"] {
+    padding-top: 10px;
+}
+
+.news-article:first-child {
+    margin-top: 20px;
+}
+
+footer p:last-of-type {
+    text-align: center;
+}
+
+button:enabled {
+    background-color: lightgreen;
+}
+
+button:disabled {
+    background-color: #ccc;
+    color: #666;
+}
+
+/* --- Стилізація списків з Лабораторної №3 --- */
+
+/* Заміна застарілого атрибута 'compact' для <ul> */
+ul[compact] {
+    padding-left: 20px;
+    line-height: 1.2;
+}
+
+/* Властивість list-style-image для маркерів */
+.product-categories {
+    list-style-image: url('https://cdn-icons-png.flaticon.com/512/561/561184.png');
+    list-style-position: inside; /* Маркер знаходиться всередині текстового блоку */
+}
+
+/* Властивості для кастомізації нумерації в <ol> */
+#order-steps {
+    counter-reset: steps-counter; /* Ініціалізуємо лічильник */
+    list-style-type: none; /* Ховаємо стандартну нумерацію */
+}
+
+#order-steps li::before {
+    counter-increment: steps-counter; /* Збільшуємо лічильник для кожного <li> */
+    content: "Крок " counter(steps-counter) ": "; /* Виводимо значення лічильника */
+    font-weight: bold;
+    color: #1e88e5;
+}
+
+/* Скорочена властивість list-style */
+#ingredients-list dt {
+    list-style: square outside; /* Квадратний маркер, винесений назовні */
+    display: list-item; /* Щоб маркер відображався */
+    font-weight: bold;
+}

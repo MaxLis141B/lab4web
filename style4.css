@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* --- Загальні стилі для обох таблиць --- */
+table {
+    width: 100%;
+    margin-top: 20px;
+    
+    /* Властивість border-collapse: з'єднує рамки комірок в одну лінію */
+    border-collapse: collapse; 
+    
+    /* Властивість table-layout: алгоритм розрахунку ширини стовпців */
+    table-layout: fixed; 
+}
+
+th, td {
+    border: 1px solid #90caf9; /* Властивість border-* */
+    padding: 12px; /* Замінює атрибут cellpadding */
+    text-align: left;
+}
+
+th {
+    background-color: #e3f2fd;
+    font-weight: bold;
+}
+
+/* --- Стилі для прайс-листа --- */
+.price-list {
+    /* Властивість border-spacing: працює тільки з border-collapse: separate */
+    border-spacing: 2px;
+}
+
+/* Властивість caption-side: розміщує заголовок під таблицею */
+.price-list caption {
+    caption-side: bottom;
+    margin-top: 10px;
+    font-style: italic;
+    color: #555;
+}
+
+.price-list tbody tr:nth-child(odd) {
+    background-color: #f5f5f5;
+}
+
+.price {
+    text-align: right;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* --- Стилі для геометричної таблиці --- */
+.geometric-table {
+    text-align: center;
+    font-weight: bold;
+}
+
+.geometric-table td {
+    height: 60px;
+    background-color: #f1f8e9;
+    vertical-align: middle;
+}
+
+/* Властивість empty-cells: ховає рамки порожніх комірок (якщо вони є) */
+.geometric-table {
+    empty-cells: hide;
+}
